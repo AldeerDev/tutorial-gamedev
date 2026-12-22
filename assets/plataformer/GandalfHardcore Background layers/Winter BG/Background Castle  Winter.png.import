@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c5ukt5lypsvqq"
-path="res://.godot/imported/Background Castle  Winter.png-387db840d2a9ae1ac75c5ad7cc828f3e.ctex"
+path="res://.godot/imported/Background Castle  Winter.png-465ddda4f3601284f2716bee7723c91c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/GandalfHardcore Background layers/Winter BG/Background Castle  Winter.png"
-dest_files=["res://.godot/imported/Background Castle  Winter.png-387db840d2a9ae1ac75c5ad7cc828f3e.ctex"]
+source_file="res://assets/plataformer/GandalfHardcore Background layers/Winter BG/Background Castle  Winter.png"
+dest_files=["res://.godot/imported/Background Castle  Winter.png-465ddda4f3601284f2716bee7723c91c.ctex"]
 
 [params]
 

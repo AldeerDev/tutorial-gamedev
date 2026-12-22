@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d3k08rxhjle6b"
-path="res://.godot/imported/Campfire with food sheet.png-504b5e051329d1c40ddc36e90ae674e5.ctex"
+path="res://.godot/imported/Campfire with food sheet.png-3d5f0600eef82d3ac37671d9d78aecd2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Animated Sprites/Campfire with food sheet.png"
-dest_files=["res://.godot/imported/Campfire with food sheet.png-504b5e051329d1c40ddc36e90ae674e5.ctex"]
+source_file="res://assets/plataformer/Animated Sprites/Campfire with food sheet.png"
+dest_files=["res://.godot/imported/Campfire with food sheet.png-3d5f0600eef82d3ac37671d9d78aecd2.ctex"]
 
 [params]
 

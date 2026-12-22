@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dfl2tf0a47hx2"
-path="res://.godot/imported/Other Tiles1.png-6d90a4fb938a9908adca87e48ff3dbc2.ctex"
+path="res://.godot/imported/Other Tiles1.png-c16c6eaf77a8eb422842661a6d99d57d.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Other Tiles1.png"
-dest_files=["res://.godot/imported/Other Tiles1.png-6d90a4fb938a9908adca87e48ff3dbc2.ctex"]
+source_file="res://assets/plataformer/Other Tiles1.png"
+dest_files=["res://.godot/imported/Other Tiles1.png-c16c6eaf77a8eb422842661a6d99d57d.ctex"]
 
 [params]
 

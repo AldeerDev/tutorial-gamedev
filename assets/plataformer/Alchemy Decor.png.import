@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dfyoujm0fb4p2"
-path="res://.godot/imported/Alchemy Decor.png-aeac7c3c229c93cc8d02eb828864be39.ctex"
+path="res://.godot/imported/Alchemy Decor.png-1133979ddc7e9da37844a5b34c68c5b6.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Alchemy Decor.png"
-dest_files=["res://.godot/imported/Alchemy Decor.png-aeac7c3c229c93cc8d02eb828864be39.ctex"]
+source_file="res://assets/plataformer/Alchemy Decor.png"
+dest_files=["res://.godot/imported/Alchemy Decor.png-1133979ddc7e9da37844a5b34c68c5b6.ctex"]
 
 [params]
 

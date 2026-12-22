@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://cytc276gq50ae"
-path="res://.godot/imported/Tree2.png-44519c944288cf08e4d831e42fb2f776.ctex"
+path="res://.godot/imported/Tree2.png-ac501cb1edc4a91440695aa4561d33df.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Tree2.png"
-dest_files=["res://.godot/imported/Tree2.png-44519c944288cf08e4d831e42fb2f776.ctex"]
+source_file="res://assets/plataformer/Tree2.png"
+dest_files=["res://.godot/imported/Tree2.png-ac501cb1edc4a91440695aa4561d33df.ctex"]
 
 [params]
 

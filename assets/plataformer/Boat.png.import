@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://peshtija1cbc"
-path="res://.godot/imported/Boat.png-2363cb6353b9360dcfda53822a007aa0.ctex"
+path="res://.godot/imported/Boat.png-fb8953aa7954fa881568e7daebe6eab8.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Boat.png"
-dest_files=["res://.godot/imported/Boat.png-2363cb6353b9360dcfda53822a007aa0.ctex"]
+source_file="res://assets/plataformer/Boat.png"
+dest_files=["res://.godot/imported/Boat.png-fb8953aa7954fa881568e7daebe6eab8.ctex"]
 
 [params]
 

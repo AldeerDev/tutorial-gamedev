@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://i7hlmksh3m0l"
-path="res://.godot/imported/Birch2.png-ae36294f77b3b57d6d60115ef226a43f.ctex"
+path="res://.godot/imported/Birch2.png-cd3b8d4c4f4264def17398eea1456152.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Birch2.png"
-dest_files=["res://.godot/imported/Birch2.png-ae36294f77b3b57d6d60115ef226a43f.ctex"]
+source_file="res://assets/plataformer/Birch2.png"
+dest_files=["res://.godot/imported/Birch2.png-cd3b8d4c4f4264def17398eea1456152.ctex"]
 
 [params]
 

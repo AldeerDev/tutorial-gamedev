@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ctfsrxidysydq"
-path="res://.godot/imported/Cooking area.png-90b29b4590b6c0b095bc3c2377ea1f86.ctex"
+path="res://.godot/imported/Cooking area.png-70ea2dcd013e989f4c28c1a8bafd42d5.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Cooking area.png"
-dest_files=["res://.godot/imported/Cooking area.png-90b29b4590b6c0b095bc3c2377ea1f86.ctex"]
+source_file="res://assets/plataformer/Cooking area.png"
+dest_files=["res://.godot/imported/Cooking area.png-70ea2dcd013e989f4c28c1a8bafd42d5.ctex"]
 
 [params]
 

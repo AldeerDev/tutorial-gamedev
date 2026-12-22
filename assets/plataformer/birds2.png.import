@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://sbrxi2jrp27"
-path="res://.godot/imported/birds2.png-815a2fd1f90cfdd10e86c2ad30b261a5.ctex"
+path="res://.godot/imported/birds2.png-48286e1aa9ccd3ced3b2d4dcb6c1aed2.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/birds2.png"
-dest_files=["res://.godot/imported/birds2.png-815a2fd1f90cfdd10e86c2ad30b261a5.ctex"]
+source_file="res://assets/plataformer/birds2.png"
+dest_files=["res://.godot/imported/birds2.png-48286e1aa9ccd3ced3b2d4dcb6c1aed2.ctex"]
 
 [params]
 

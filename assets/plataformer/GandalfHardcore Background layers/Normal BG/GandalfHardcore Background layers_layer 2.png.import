@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://bubv4s0w55aaj"
-path="res://.godot/imported/GandalfHardcore Background layers_layer 2.png-fa0c6b4ef567cc30f56f1d93732f5c06.ctex"
+path="res://.godot/imported/GandalfHardcore Background layers_layer 2.png-7411f2f5955677dedf1493d8f16e93de.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/GandalfHardcore Background layers/Normal BG/GandalfHardcore Background layers_layer 2.png"
-dest_files=["res://.godot/imported/GandalfHardcore Background layers_layer 2.png-fa0c6b4ef567cc30f56f1d93732f5c06.ctex"]
+source_file="res://assets/plataformer/GandalfHardcore Background layers/Normal BG/GandalfHardcore Background layers_layer 2.png"
+dest_files=["res://.godot/imported/GandalfHardcore Background layers_layer 2.png-7411f2f5955677dedf1493d8f16e93de.ctex"]
 
 [params]
 

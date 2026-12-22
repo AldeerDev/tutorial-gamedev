@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://yslawxwdcdgp"
-path="res://.godot/imported/GandalfHardcore Portal sheet.png-63490a805b50beb2b1751e59ea91d968.ctex"
+path="res://.godot/imported/GandalfHardcore Portal sheet.png-1f68a9644ad65a411a27c59960fa5734.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Animated Sprites/GandalfHardcore Portal sheet.png"
-dest_files=["res://.godot/imported/GandalfHardcore Portal sheet.png-63490a805b50beb2b1751e59ea91d968.ctex"]
+source_file="res://assets/plataformer/Animated Sprites/GandalfHardcore Portal sheet.png"
+dest_files=["res://.godot/imported/GandalfHardcore Portal sheet.png-1f68a9644ad65a411a27c59960fa5734.ctex"]
 
 [params]
 

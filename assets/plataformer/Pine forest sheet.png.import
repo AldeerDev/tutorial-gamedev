@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://csnsj6vgdl6ts"
-path="res://.godot/imported/Pine forest sheet.png-c919c55a861ed61694b50d6ccad317d7.ctex"
+path="res://.godot/imported/Pine forest sheet.png-166a9f60d352d1d331b52fcd46b014bd.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Pine forest sheet.png"
-dest_files=["res://.godot/imported/Pine forest sheet.png-c919c55a861ed61694b50d6ccad317d7.ctex"]
+source_file="res://assets/plataformer/Pine forest sheet.png"
+dest_files=["res://.godot/imported/Pine forest sheet.png-166a9f60d352d1d331b52fcd46b014bd.ctex"]
 
 [params]
 

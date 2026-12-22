@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://d1nwjmehqkch5"
-path="res://.godot/imported/Snow blizzard sheet frame size 484x274.png-074da3efeb8e011ac11fc86a4f33013e.ctex"
+path="res://.godot/imported/Snow blizzard sheet frame size 484x274.png-e9f5f5ce8b13eb37aa3d2309c11be752.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Snow blizzard sheet frame size 484x274.png"
-dest_files=["res://.godot/imported/Snow blizzard sheet frame size 484x274.png-074da3efeb8e011ac11fc86a4f33013e.ctex"]
+source_file="res://assets/plataformer/Snow blizzard sheet frame size 484x274.png"
+dest_files=["res://.godot/imported/Snow blizzard sheet frame size 484x274.png-e9f5f5ce8b13eb37aa3d2309c11be752.ctex"]
 
 [params]
 

@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://465qj1jtv7f1"
-path="res://.godot/imported/Furnace and Sawmill.png-ef42d5e7301e5c4339580ad2904f7d4c.ctex"
+path="res://.godot/imported/Furnace and Sawmill.png-ce2e8d394e27e15a2cc22b2ce264b80e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Furnace and Sawmill.png"
-dest_files=["res://.godot/imported/Furnace and Sawmill.png-ef42d5e7301e5c4339580ad2904f7d4c.ctex"]
+source_file="res://assets/plataformer/Furnace and Sawmill.png"
+dest_files=["res://.godot/imported/Furnace and Sawmill.png-ce2e8d394e27e15a2cc22b2ce264b80e.ctex"]
 
 [params]
 

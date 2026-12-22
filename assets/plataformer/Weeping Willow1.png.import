@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://c0jguoe724ynw"
-path="res://.godot/imported/Weeping Willow1.png-35108d13cc5c7c5c5d8d5a69af19c397.ctex"
+path="res://.godot/imported/Weeping Willow1.png-e5c7143d0050fb132e2dad5ea8d93244.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Weeping Willow1.png"
-dest_files=["res://.godot/imported/Weeping Willow1.png-35108d13cc5c7c5c5d8d5a69af19c397.ctex"]
+source_file="res://assets/plataformer/Weeping Willow1.png"
+dest_files=["res://.godot/imported/Weeping Willow1.png-e5c7143d0050fb132e2dad5ea8d93244.ctex"]
 
 [params]
 

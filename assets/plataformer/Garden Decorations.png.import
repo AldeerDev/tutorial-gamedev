@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://ld3kcxytfcsr"
-path="res://.godot/imported/Garden Decorations.png-ba293988cfbd3ba77913369248d08562.ctex"
+path="res://.godot/imported/Garden Decorations.png-e67e685c24c130b3f9eafd2800ac627e.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Garden Decorations.png"
-dest_files=["res://.godot/imported/Garden Decorations.png-ba293988cfbd3ba77913369248d08562.ctex"]
+source_file="res://assets/plataformer/Garden Decorations.png"
+dest_files=["res://.godot/imported/Garden Decorations.png-e67e685c24c130b3f9eafd2800ac627e.ctex"]
 
 [params]
 

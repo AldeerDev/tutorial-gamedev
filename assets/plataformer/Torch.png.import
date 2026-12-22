@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dqelnjessywii"
-path="res://.godot/imported/Torch.png-90fca82586bb4d20bc8bd20c0fd20d37.ctex"
+path="res://.godot/imported/Torch.png-f7b4bb57b79754a0589b30d7969088da.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Torch.png"
-dest_files=["res://.godot/imported/Torch.png-90fca82586bb4d20bc8bd20c0fd20d37.ctex"]
+source_file="res://assets/plataformer/Torch.png"
+dest_files=["res://.godot/imported/Torch.png-f7b4bb57b79754a0589b30d7969088da.ctex"]
 
 [params]
 

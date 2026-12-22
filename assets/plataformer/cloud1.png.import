@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://byrs5ynua5hsi"
-path="res://.godot/imported/cloud1.png-24a4c7320cf0825427e792664b41eb5c.ctex"
+path="res://.godot/imported/cloud1.png-ffb521907c87840f66e3f3dee1607d0c.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/cloud1.png"
-dest_files=["res://.godot/imported/cloud1.png-24a4c7320cf0825427e792664b41eb5c.ctex"]
+source_file="res://assets/plataformer/cloud1.png"
+dest_files=["res://.godot/imported/cloud1.png-ffb521907c87840f66e3f3dee1607d0c.ctex"]
 
 [params]
 

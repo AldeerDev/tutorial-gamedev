@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://chcpdb5eqjbhj"
-path="res://.godot/imported/Berry bush.png-dc056c9690ed80f85bc32372f5c91bd8.ctex"
+path="res://.godot/imported/Berry bush.png-cd30978fcc36f91a80029ea2207475be.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Berry bush.png"
-dest_files=["res://.godot/imported/Berry bush.png-dc056c9690ed80f85bc32372f5c91bd8.ctex"]
+source_file="res://assets/plataformer/Berry bush.png"
+dest_files=["res://.godot/imported/Berry bush.png-cd30978fcc36f91a80029ea2207475be.ctex"]
 
 [params]
 

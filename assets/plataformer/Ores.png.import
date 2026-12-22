@@ -3,15 +3,15 @@
 importer="texture"
 type="CompressedTexture2D"
 uid="uid://dhg4wj8lki86q"
-path="res://.godot/imported/Ores.png-a476103bc20bf3ccb203955bd45a62b3.ctex"
+path="res://.godot/imported/Ores.png-a23b45d73ab72109ef1d9247f0e01e8b.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://assets/GandalfHardcore FREE Platformer Assets/Ores.png"
-dest_files=["res://.godot/imported/Ores.png-a476103bc20bf3ccb203955bd45a62b3.ctex"]
+source_file="res://assets/plataformer/Ores.png"
+dest_files=["res://.godot/imported/Ores.png-a23b45d73ab72109ef1d9247f0e01e8b.ctex"]
 
 [params]
 
