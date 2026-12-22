@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://d4k0kvfjhvmmm"]
 
 [ext_resource type="Texture2D" uid="uid://chjpa72171p6h" path="res://assets/player/_Idle.png" id="1_8afob"]
+[ext_resource type="Script" uid="uid://dfocpsapvjmsl" path="res://scenes/player/player.gd" id="1_dovo2"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_dovo2"]
 atlas = ExtResource("1_8afob")
@@ -85,11 +86,12 @@ radius = 6.0
 height = 38.0
 
 [node name="Player" type="CharacterBody2D" unique_id=1798093952]
+script = ExtResource("1_dovo2")
 metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1914866562]
 sprite_frames = SubResource("SpriteFrames_6m1ak")
-frame_progress = 0.3024672
+frame_progress = 0.2542638
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=639636274]
 position = Vector2(-5, 22)
