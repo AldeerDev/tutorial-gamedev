@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://m10pr1ufmcg4"]
 
 [ext_resource type="Texture2D" uid="uid://cmawo73ejcyup" path="res://assets/items/coins-chests-etc-2-0.png" id="1_npg62"]
+[ext_resource type="Script" uid="uid://d0jf4of1tb8am" path="res://scenes/objects/coin.gd" id="1_xxg5f"]
 
 [sub_resource type="AtlasTexture" id="AtlasTexture_xxg5f"]
 atlas = ExtResource("1_npg62")
@@ -57,6 +58,7 @@ radius = 2.0
 height = 14.0
 
 [node name="Coin" type="Area2D" unique_id=1829286246]
+script = ExtResource("1_xxg5f")
 metadata/_edit_group_ = true
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=501958953]
