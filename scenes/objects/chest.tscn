@@ -1,0 +1,51 @@
+[gd_scene format=3 uid="uid://cpmypb650g2i0"]
+
+[ext_resource type="Texture2D" uid="uid://cmawo73ejcyup" path="res://assets/items/coins-chests-etc-2-0.png" id="1_bas4e"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_opa1x"]
+size = Vector2(14, 14)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_acra8"]
+atlas = ExtResource("1_bas4e")
+region = Rect2(96, 544, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_pev8c"]
+atlas = ExtResource("1_bas4e")
+region = Rect2(112, 544, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_nj372"]
+atlas = ExtResource("1_bas4e")
+region = Rect2(128, 544, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5vikd"]
+atlas = ExtResource("1_bas4e")
+region = Rect2(144, 544, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_eiphe"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_acra8")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_pev8c")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_nj372")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5vikd")
+}],
+"loop": 1,
+"name": &"default",
+"speed": 5.0
+}]
+
+[node name="Area2D" type="Area2D" unique_id=647100208]
+metadata/_edit_group_ = true
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1533652620]
+shape = SubResource("RectangleShape2D_opa1x")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1217475923]
+sprite_frames = SubResource("SpriteFrames_eiphe")
