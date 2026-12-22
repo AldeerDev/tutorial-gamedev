@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://m10pr1ufmcg4"]
+
+[ext_resource type="Texture2D" uid="uid://cmawo73ejcyup" path="res://assets/items/coins-chests-etc-2-0.png" id="1_npg62"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_xxg5f"]
+atlas = ExtResource("1_npg62")
+region = Rect2(64, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_5towm"]
+atlas = ExtResource("1_npg62")
+region = Rect2(80, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_v6le6"]
+atlas = ExtResource("1_npg62")
+region = Rect2(96, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_28h24"]
+atlas = ExtResource("1_npg62")
+region = Rect2(112, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_gcuwf"]
+atlas = ExtResource("1_npg62")
+region = Rect2(128, 64, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_86amp"]
+atlas = ExtResource("1_npg62")
+region = Rect2(144, 64, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_fwtuy"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_xxg5f")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_5towm")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_v6le6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_28h24")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_gcuwf")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_86amp")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 8.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_sgp6g"]
+radius = 2.0
+height = 14.0
+
+[node name="Coin" type="Area2D" unique_id=1829286246]
+metadata/_edit_group_ = true
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=501958953]
+sprite_frames = SubResource("SpriteFrames_fwtuy")
+animation = &"idle"
+frame_progress = 0.17792687
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1021304195]
+shape = SubResource("CapsuleShape2D_sgp6g")
