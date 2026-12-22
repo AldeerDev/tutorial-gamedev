@@ -1,0 +1,18 @@
+# Caché de Godot 4 (se regenera sola)
+.godot/
+
+# Plantilla de compilación para Android
+/android/
+
+# Exportaciones del juego (si las guardas en estas carpetas)
+/build/
+/export/
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
+
+# Solo si usas C#
+.mono/
+bin/
+obj/
