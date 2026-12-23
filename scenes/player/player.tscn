@@ -168,7 +168,7 @@ metadata/_edit_group_ = true
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=1914866562]
 sprite_frames = SubResource("SpriteFrames_6m1ak")
 animation = &"run"
-frame_progress = 0.15849446
+frame_progress = 0.43286577
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=639636274]
 position = Vector2(-5, 22)
