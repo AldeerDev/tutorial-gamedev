@@ -3,6 +3,8 @@ extends CharacterBody2D
 @onready var sprite: AnimatedSprite2D = $AnimatedSprite2D
 
 const SPEED: float = 200.0
+const GRAVITY: float = 980.0
+const JUMP_PWR: float = -400.0
 
 func _ready() -> void:
 	sprite.play("idle")
@@ -18,4 +20,10 @@ func _physics_process(delta: float) -> void:
 	
 	velocity.x = direction * SPEED
 	
-	move_and_slide()
+	if not is_on_floor():
+		velocity.y += GRAVITY * delta
+		
+	if Input.is_action_just_pressed("jump") and is_on_floor():
+		velocity.y = JUMP_PWR
+	
+	move_and_slide() 
